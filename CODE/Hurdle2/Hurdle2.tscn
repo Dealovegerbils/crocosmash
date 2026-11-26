@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://3ol0m8ua4k7c"]
+
+[ext_resource type="Script" uid="uid://bwfhwr2375q1q" path="res://Hurdle2/Hurdle2.gd" id="1_7xlga"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ngct0"]
+
+[node name="Hurdle2" type="StaticBody2D" unique_id=258754934]
+position = Vector2(17, 44)
+constant_linear_velocity = Vector2(10, 10)
+script = ExtResource("1_7xlga")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1708999111]
+scale = Vector2(6, 6)
+shape = SubResource("CircleShape2D_ngct0")

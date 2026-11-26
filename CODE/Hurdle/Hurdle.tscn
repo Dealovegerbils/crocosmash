@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bhf8i1kdwp8cc"]
+
+[ext_resource type="Script" uid="uid://dvj7kkl1tmh0r" path="res://Hurdle/Hurdle.gd" id="1_pj2dq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ngct0"]
+size = Vector2(10, 30)
+
+[node name="Hurdle" type="StaticBody2D" unique_id=2130357970]
+script = ExtResource("1_pj2dq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2125093493]
+modulate = Color(1, 0.2901961, 1, 1)
+scale = Vector2(2, 1.9999999)
+skew = 0.27401662
+shape = SubResource("RectangleShape2D_ngct0")

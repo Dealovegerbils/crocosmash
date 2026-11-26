@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://ddmek33s1bebu"]
+
+[ext_resource type="Script" uid="uid://dljffjjrjqfou" path="res://Crocodile/crocodile.gd" id="1_3sx1x"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3daxb"]
+
+[node name="Crocodile" type="CharacterBody2D" unique_id=491220531]
+script = ExtResource("1_3sx1x")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=155829733]
+position = Vector2(0, -18)
+shape = SubResource("CapsuleShape2D_3daxb")

@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://djderadyckijl"]
+
+[ext_resource type="Script" uid="uid://c4pcqyuqeiaab" path="res://Main/Main.gd" id="1_lxy7q"]
+[ext_resource type="PackedScene" uid="uid://3ol0m8ua4k7c" path="res://Hurdle2/Hurdle2.tscn" id="2_6aewd"]
+[ext_resource type="PackedScene" uid="uid://ddmek33s1bebu" path="res://Crocodile/Crocodile.tscn" id="2_83ytx"]
+[ext_resource type="PackedScene" uid="uid://mgjg2ehpdubd" path="res://Ground/Ground.tscn" id="3_amygn"]
+
+[node name="Main" type="Node" unique_id=1524805485]
+script = ExtResource("1_lxy7q")
+
+[node name="Timer" type="Timer" parent="." unique_id=690179789]
+autostart = true
+
+[node name="Hurdle2" parent="." unique_id=258754934 instance=ExtResource("2_6aewd")]
+position = Vector2(1040, 604)
+scale = Vector2(0.5, 0.5)
+
+[node name="Crocodile" parent="." unique_id=491220531 instance=ExtResource("2_83ytx")]
+position = Vector2(554, 315)
+
+[node name="Ground" parent="." unique_id=1300393328 instance=ExtResource("3_amygn")]
+position = Vector2(-21, 6)
