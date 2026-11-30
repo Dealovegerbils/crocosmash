@@ -1,14 +1,30 @@
 [gd_scene format=3 uid="uid://cpk824k23yge2"]
 
+[ext_resource type="Script" uid="uid://4a47ko12jhd1" path="res://PlayerUI/player_ui.gd" id="1_7o3gy"]
+[ext_resource type="Texture2D" uid="uid://iq1a7k0qtkrh" path="res://Crocodile/crocosmash.png" id="2_4n4wi"]
+
 [node name="PlayerUi" type="PanelContainer" unique_id=875685497]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 206.0
-offset_right = -255.0
-offset_bottom = -521.0
+offset_left = 12.0
+offset_bottom = 5.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
 accessibility_region = true
+script = ExtResource("1_7o3gy")
+
+[node name="VBox" type="VBoxContainer" parent="." unique_id=1992843754]
+layout_mode = 2
+
+[node name="ScoreUI" type="Label" parent="VBox" unique_id=970298800]
+layout_mode = 2
+
+[node name="PlayerLivesUI" type="HBoxContainer" parent="VBox" unique_id=1639618255]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="VBox/PlayerLivesUI" unique_id=514877510]
+layout_mode = 2
+texture = ExtResource("2_4n4wi")
