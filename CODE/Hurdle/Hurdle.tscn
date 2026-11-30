@@ -10,6 +10,6 @@ script = ExtResource("1_pj2dq")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2125093493]
 modulate = Color(1, 0.2901961, 1, 1)
+position = Vector2(12, -29)
 scale = Vector2(2, 1.9999999)
-skew = 0.27401662
 shape = SubResource("RectangleShape2D_ngct0")

@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://ddmek33s1bebu"]
 
 [ext_resource type="Script" uid="uid://dljffjjrjqfou" path="res://Crocodile/crocodile.gd" id="1_3sx1x"]
+[ext_resource type="Texture2D" uid="uid://iq1a7k0qtkrh" path="res://Crocodile/crocosmash.png" id="2_wjxa7"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3daxb"]
 
@@ -12,3 +13,4 @@ position = Vector2(0, -18)
 shape = SubResource("CapsuleShape2D_3daxb")
 
 [node name="Sprite2D" type="Sprite2D" parent="CollisionShape2D" unique_id=721721033]
+texture = ExtResource("2_wjxa7")
