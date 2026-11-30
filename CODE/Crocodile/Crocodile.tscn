@@ -10,3 +10,5 @@ script = ExtResource("1_3sx1x")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=155829733]
 position = Vector2(0, -18)
 shape = SubResource("CapsuleShape2D_3daxb")
+
+[node name="Sprite2D" type="Sprite2D" parent="CollisionShape2D" unique_id=721721033]
