@@ -4,13 +4,18 @@
 [ext_resource type="Texture2D" uid="uid://iq1a7k0qtkrh" path="res://Crocodile/crocosmash.png" id="2_wjxa7"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_3daxb"]
+radius = 33.0
+height = 90.0
 
 [node name="Crocodile" type="CharacterBody2D" unique_id=491220531]
 script = ExtResource("1_3sx1x")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=155829733]
-position = Vector2(0, -18)
+position = Vector2(2, -22)
 shape = SubResource("CapsuleShape2D_3daxb")
 
 [node name="Sprite2D" type="Sprite2D" parent="CollisionShape2D" unique_id=721721033]
+texture_filter = 1
+position = Vector2(5, -7.999999)
+scale = Vector2(3.046875, 3.09375)
 texture = ExtResource("2_wjxa7")

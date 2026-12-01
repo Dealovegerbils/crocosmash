@@ -3,12 +3,19 @@
 [ext_resource type="Script" uid="uid://4a47ko12jhd1" path="res://PlayerUI/player_ui.gd" id="1_7o3gy"]
 [ext_resource type="Texture2D" uid="uid://iq1a7k0qtkrh" path="res://Crocodile/crocosmash.png" id="2_4n4wi"]
 
+[sub_resource type="Theme" id="Theme_w2gmq"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_xk4sn"]
+
 [node name="PlayerUi" type="PanelContainer" unique_id=875685497]
+custom_minimum_size = Vector2(100, 100)
+custom_maximum_size = Vector2(600, 500)
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 12.0
-offset_bottom = 5.0
+offset_left = 282.0
+offset_right = -270.0
+offset_bottom = -539.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 4
@@ -18,13 +25,27 @@ script = ExtResource("1_7o3gy")
 
 [node name="VBox" type="VBoxContainer" parent="." unique_id=1992843754]
 layout_mode = 2
+alignment = 2
 
 [node name="ScoreUI" type="Label" parent="VBox" unique_id=970298800]
+custom_maximum_size = Vector2(700, 200)
+propagate_maximum_size = true
 layout_mode = 2
+size_flags_vertical = 2
+size_flags_stretch_ratio = 12.68
+theme = SubResource("Theme_w2gmq")
+theme_type_variation = &"HeaderMedium"
+text = "123456789"
+label_settings = SubResource("LabelSettings_xk4sn")
+horizontal_alignment = 1
 
-[node name="PlayerLivesUI" type="HBoxContainer" parent="VBox" unique_id=1639618255]
-layout_mode = 2
+[node name="PlayerLivesUI" type="HBoxContainer" parent="VBox/ScoreUI" unique_id=1639618255]
+layout_mode = 0
+offset_left = 76.0
+offset_top = 51.0
+offset_right = 509.0
+offset_bottom = 83.0
 
-[node name="TextureRect" type="TextureRect" parent="VBox/PlayerLivesUI" unique_id=514877510]
+[node name="TextureRect" type="TextureRect" parent="VBox/ScoreUI/PlayerLivesUI" unique_id=514877510]
 layout_mode = 2
 texture = ExtResource("2_4n4wi")

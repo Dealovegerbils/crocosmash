@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b30753n3neaki"]
+
+[ext_resource type="Script" uid="uid://cxt62mg6jy5yn" path="res://HurdleSpawner/hurdle_spawner.gd" id="1_uq0wt"]
+
+[node name="HurdleSpawner" type="Node2D" unique_id=1562931904]
+script = ExtResource("1_uq0wt")
+
+[node name="Range1" type="Node2D" parent="." unique_id=2065778722]
+position = Vector2(341, -13)
+
+[node name="Timer" type="Timer" parent="." unique_id=341632986]
+autostart = true

@@ -3,13 +3,20 @@
 [ext_resource type="Script" uid="uid://dvj7kkl1tmh0r" path="res://Hurdle/Hurdle.gd" id="1_pj2dq"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ngct0"]
-size = Vector2(10, 30)
+size = Vector2(24.5, 39.000004)
+
+[sub_resource type="QuadMesh" id="QuadMesh_x0el1"]
 
 [node name="Hurdle" type="StaticBody2D" unique_id=2130357970]
 script = ExtResource("1_pj2dq")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2125093493]
 modulate = Color(1, 0.2901961, 1, 1)
-position = Vector2(12, -29)
+position = Vector2(26.5, -38)
 scale = Vector2(2, 1.9999999)
 shape = SubResource("RectangleShape2D_ngct0")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=1457308205]
+position = Vector2(27.75, -37.75)
+scale = Vector2(56.5, 76.5)
+mesh = SubResource("QuadMesh_x0el1")
