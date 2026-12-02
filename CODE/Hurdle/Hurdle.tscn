@@ -7,7 +7,7 @@ size = Vector2(24.5, 39.000004)
 
 [sub_resource type="QuadMesh" id="QuadMesh_x0el1"]
 
-[node name="Hurdle" type="StaticBody2D" unique_id=2130357970]
+[node name="Hurdle" type="Area2D" unique_id=2089502385]
 script = ExtResource("1_pj2dq")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2125093493]
@@ -17,6 +17,7 @@ scale = Vector2(2, 1.9999999)
 shape = SubResource("RectangleShape2D_ngct0")
 
 [node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=1457308205]
+visible = false
 position = Vector2(27.75, -37.75)
 scale = Vector2(56.5, 76.5)
 mesh = SubResource("QuadMesh_x0el1")

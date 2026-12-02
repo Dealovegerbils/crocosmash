@@ -2,8 +2,7 @@ extends CharacterBody2D
 class_name Crocodile
 
 const SPEED = 300.0
-const JUMP_VELOCITY = -400.0
-
+const JUMP_VELOCITY = -600
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
@@ -23,3 +22,6 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 
 	move_and_slide()
+
+func die():
+	queue_free.call_deferred()

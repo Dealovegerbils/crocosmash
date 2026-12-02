@@ -10,7 +10,7 @@ func spawn_hurdle():
 	hurdle.scale *= randi_range(1,range_1.position.y / -20)
 	hurdle.position = position
 	get_parent().add_child(hurdle)
-	timer.wait_time = randf_range(1,3)
+	timer.wait_time = randf_range(5,9)
 	print("spawned")
 
 # Called when the node enters the scene tree for the first time.
