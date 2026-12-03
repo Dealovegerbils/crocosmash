@@ -1,10 +1,13 @@
 [gd_scene format=3 uid="uid://mgjg2ehpdubd"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_3daxb"]
-size = Vector2(1162, 20)
+[ext_resource type="Script" uid="uid://bdjieg7ypyg1t" path="res://Ground/Ground.gd" id="1_5e8mh"]
 
-[node name="Ground" type="StaticBody2D" unique_id=1068729735]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3daxb"]
+size = Vector2(3138, 34)
+
+[node name="Ground" type="StaticBody2D" unique_id=551920161]
+script = ExtResource("1_5e8mh")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=585924049]
-position = Vector2(597, 637)
+position = Vector2(289, 635)
 shape = SubResource("RectangleShape2D_3daxb")

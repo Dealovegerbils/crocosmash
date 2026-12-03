@@ -1,7 +1,7 @@
 extends PanelContainer
 class_name PlayerUI
  
-var main 
+var main
 
 @onready var score_ui: Label = $VBox/ScoreUI
 @onready var player_lives_ui: HBoxContainer = $VBox/ScoreUI/PlayerLivesUI

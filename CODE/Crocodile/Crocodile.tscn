@@ -16,6 +16,19 @@ shape = SubResource("CapsuleShape2D_3daxb")
 
 [node name="Sprite2D" type="Sprite2D" parent="CollisionShape2D" unique_id=721721033]
 texture_filter = 1
-position = Vector2(5, -7.999999)
+position = Vector2(5, -8)
 scale = Vector2(3.046875, 3.09375)
 texture = ExtResource("2_wjxa7")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=495883032]
+ignore_rotation = false
+limit_left = -1050
+limit_top = -10000
+limit_right = 1050
+limit_bottom = 10000
+position_smoothing_enabled = true
+position_smoothing_speed = 1.0
+drag_horizontal_enabled = true
+drag_vertical_enabled = true
+drag_horizontal_offset = 1.0
+drag_bottom_margin = 1.0

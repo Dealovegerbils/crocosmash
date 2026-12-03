@@ -46,6 +46,6 @@ offset_top = 51.0
 offset_right = 509.0
 offset_bottom = 83.0
 
-[node name="TextureRect" type="TextureRect" parent="VBox/ScoreUI/PlayerLivesUI" unique_id=514877510]
+[node name="Lives" type="TextureRect" parent="VBox/ScoreUI/PlayerLivesUI" unique_id=514877510]
 layout_mode = 2
 texture = ExtResource("2_4n4wi")
