@@ -6,7 +6,7 @@
 script = ExtResource("1_uq0wt")
 
 [node name="Range1" type="Node2D" parent="." unique_id=2065778722]
-position = Vector2(341, -13)
+position = Vector2(169, 1)
 
 [node name="Timer" type="Timer" parent="." unique_id=341632986]
 autostart = true

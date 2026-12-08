@@ -1,17 +1,19 @@
 [gd_scene format=3 uid="uid://djderadyckijl"]
 
 [ext_resource type="Script" uid="uid://c4pcqyuqeiaab" path="res://Main/Main.gd" id="1_lxy7q"]
-[ext_resource type="PackedScene" uid="uid://3ol0m8ua4k7c" path="res://Hurdle2/Hurdle2.tscn" id="2_6aewd"]
 [ext_resource type="PackedScene" uid="uid://ddmek33s1bebu" path="res://Crocodile/Crocodile.tscn" id="2_83ytx"]
+[ext_resource type="PackedScene" uid="uid://b8kf6fqbpln18" path="res://Speed/HurdleRoot.tscn" id="2_hh5pf"]
 [ext_resource type="PackedScene" uid="uid://b30753n3neaki" path="res://HurdleSpawner/HurdleSpawner.tscn" id="2_u2i7p"]
 [ext_resource type="PackedScene" uid="uid://mgjg2ehpdubd" path="res://Ground/Ground.tscn" id="3_amygn"]
 [ext_resource type="PackedScene" uid="uid://cpk824k23yge2" path="res://PlayerUI/PlayerUI.tscn" id="5_6aewd"]
+[ext_resource type="Texture2D" uid="uid://cmc8cpqvmbsjb" path="res://icon.svg" id="7_hh5pf"]
 
 [node name="Main" type="Node" unique_id=1524805485]
 script = ExtResource("1_lxy7q")
 
-[node name="HurdleSpawner" parent="." unique_id=1562931904 instance=ExtResource("2_u2i7p")]
+[node name="HurdleSpawner" parent="." unique_id=1562931904 node_paths=PackedStringArray("hurdle_root") instance=ExtResource("2_u2i7p")]
 position = Vector2(1123, 640)
+hurdle_root = NodePath("../HurdleRoot")
 
 [node name="Range1" parent="HurdleSpawner" index="0" unique_id=2065778722]
 position = Vector2(-1, -41)
@@ -19,16 +21,19 @@ position = Vector2(-1, -41)
 [node name="Timer" type="Timer" parent="." unique_id=690179789]
 autostart = true
 
-[node name="Hurdle2" parent="." unique_id=258754934 instance=ExtResource("2_6aewd")]
-position = Vector2(1040, 604)
-scale = Vector2(0.5, 0.5)
-
 [node name="Crocodile" parent="." unique_id=491220531 instance=ExtResource("2_83ytx")]
-position = Vector2(529, 320)
+position = Vector2(218, 49)
 
 [node name="Ground" parent="." unique_id=1300393328 instance=ExtResource("3_amygn")]
 position = Vector2(-21, 6)
 
 [node name="PlayerUi" parent="." unique_id=875685497 instance=ExtResource("5_6aewd")]
+
+[node name="HurdleRoot" parent="." unique_id=71013026 instance=ExtResource("2_hh5pf")]
+position = Vector2(1123, 640)
+
+[node name="Icon" type="Sprite2D" parent="HurdleRoot" unique_id=594077170]
+position = Vector2(-642, -142)
+texture = ExtResource("7_hh5pf")
 
 [editable path="HurdleSpawner"]
