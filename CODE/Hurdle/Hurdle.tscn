@@ -17,7 +17,6 @@ scale = Vector2(2, 1.9999999)
 shape = SubResource("RectangleShape2D_ngct0")
 
 [node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=1457308205]
-visible = false
-position = Vector2(27.75, -37.75)
-scale = Vector2(56.5, 76.5)
+position = Vector2(14.249999, -37.75)
+scale = Vector2(29.499998, 76.5)
 mesh = SubResource("QuadMesh_x0el1")

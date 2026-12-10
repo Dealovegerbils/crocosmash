@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://b8kf6fqbpln18"]
+
+[ext_resource type="Script" uid="uid://5u7c56luhd7f" path="res://HurdleRoot/HurdleRoot.gd" id="1_ch8iv"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_3daxb"]
+
+[node name="HurdleRoot" type="Node2D" unique_id=71013026]
+script = ExtResource("1_ch8iv")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=323375892]
+position = Vector2(0.7502841, -23.249994)
+scale = Vector2(20.522678, 47.500008)
+mesh = SubResource("SphereMesh_3daxb")

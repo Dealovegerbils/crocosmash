@@ -1,6 +1,0 @@
-[gd_scene format=3 uid="uid://b8kf6fqbpln18"]
-
-[ext_resource type="Script" uid="uid://5u7c56luhd7f" path="res://Speed/HurdleRoot.gd" id="1_ch8iv"]
-
-[node name="HurdleRoot" type="Node2D" unique_id=71013026]
-script = ExtResource("1_ch8iv")

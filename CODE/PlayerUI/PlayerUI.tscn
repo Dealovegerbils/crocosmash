@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://cpk824k23yge2"]
 
-[ext_resource type="Script" uid="uid://4a47ko12jhd1" path="res://PlayerUI/player_ui.gd" id="1_7o3gy"]
+[ext_resource type="Script" uid="uid://4a47ko12jhd1" path="res://PlayerUI/PlayerUI.gd" id="1_7o3gy"]
 [ext_resource type="Texture2D" uid="uid://iq1a7k0qtkrh" path="res://Crocodile/crocosmash.png" id="2_4n4wi"]
 
 [sub_resource type="Theme" id="Theme_w2gmq"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_xk4sn"]
 
-[node name="PlayerUi" type="PanelContainer" unique_id=875685497]
+[node name="PlayerUI" type="PanelContainer" unique_id=875685497]
 custom_minimum_size = Vector2(100, 100)
 custom_maximum_size = Vector2(600, 500)
 anchors_preset = 15

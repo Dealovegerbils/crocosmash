@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://b30753n3neaki"]
 
-[ext_resource type="Script" uid="uid://cxt62mg6jy5yn" path="res://HurdleSpawner/hurdle_spawner.gd" id="1_uq0wt"]
+[ext_resource type="Script" uid="uid://cxt62mg6jy5yn" path="res://Hurdle/HurdleSpawner.gd" id="1_uq0wt"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_3daxb"]
+size = Vector3(100, 100, 1)
 
 [node name="HurdleSpawner" type="Node2D" unique_id=1562931904]
 script = ExtResource("1_uq0wt")
@@ -10,3 +13,6 @@ position = Vector2(169, 1)
 
 [node name="Timer" type="Timer" parent="." unique_id=341632986]
 autostart = true
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=1623546269]
+mesh = SubResource("BoxMesh_3daxb")
